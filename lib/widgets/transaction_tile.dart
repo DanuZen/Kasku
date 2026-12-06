@@ -21,8 +21,10 @@ class TransactionTile extends StatelessWidget {
     final textTheme = Theme.of(context).textTheme;
 
     final isIncome = transaction.type == TransactionType.income;
-    final amountColor =
-        isIncome ? const Color(0xFF1B873F) : colorScheme.error;
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    final incomeColor =
+        isDark ? const Color(0xFF66BB6A) : const Color(0xFF1B873F);
+    final amountColor = isIncome ? incomeColor : colorScheme.error;
     final prefix = isIncome ? '+ ' : '- ';
 
     final catColor = CategoryModel.colorFor(transaction.categoryColor);

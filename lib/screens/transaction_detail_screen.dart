@@ -79,8 +79,10 @@ class TransactionDetailScreen extends StatelessWidget {
     final colorScheme = Theme.of(context).colorScheme;
     final textTheme = Theme.of(context).textTheme;
     final isIncome = tx.type == TransactionType.income;
-    final amountColor =
-        isIncome ? const Color(0xFF1B873F) : colorScheme.error;
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    final incomeColor =
+        isDark ? const Color(0xFF66BB6A) : const Color(0xFF1B873F);
+    final amountColor = isIncome ? incomeColor : colorScheme.error;
     final catColor = CategoryModel.colorFor(tx.categoryColor);
     final catIcon = CategoryModel.iconFor(tx.categoryIcon);
 
@@ -111,9 +113,12 @@ class TransactionDetailScreen extends StatelessWidget {
       ),
       body: SingleChildScrollView(
         padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.stretch,
-          children: [
+        child: Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: 640),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
             Card(
               child: Padding(
                 padding: const EdgeInsets.all(20),
@@ -215,6 +220,8 @@ class TransactionDetailScreen extends StatelessWidget {
               ],
             ),
           ],
+        ),
+          ),
         ),
       ),
     );

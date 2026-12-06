@@ -19,6 +19,9 @@ class SummaryCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final colorScheme = Theme.of(context).colorScheme;
     final textTheme = Theme.of(context).textTheme;
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    final incomeColor =
+        isDark ? const Color(0xFF66BB6A) : const Color(0xFF1B873F);
 
     return Card(
       color: colorScheme.primaryContainer,
@@ -53,7 +56,7 @@ class SummaryCard extends StatelessWidget {
                     label: 'Pemasukan',
                     amount: income,
                     icon: Icons.arrow_downward_rounded,
-                    accentColor: const Color(0xFF1B873F),
+                    accentColor: incomeColor,
                   ),
                 ),
                 const SizedBox(width: 12),

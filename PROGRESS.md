@@ -45,12 +45,12 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - [x] T3.3 Simpan tema & filter terakhir (shared_preferences)
 
 ## Fase 4 – UI/UX
-- [ ] T4.1 Loading state di semua layar
-- [ ] T4.2 Error state + tombol "Coba lagi" + SnackBar
-- [ ] T4.3 Empty state (ilustrasi/teks)
-- [ ] T4.4 Responsif (tablet/landscape)
-- [ ] T4.5 Tema terang/gelap, ikon & warna kategori
-- [ ] T4.6 Uji alur navigasi, tombol back
+- [x] T4.1 Loading state di semua layar
+- [x] T4.2 Error state + tombol "Coba lagi" + SnackBar
+- [x] T4.3 Empty state (ilustrasi/teks)
+- [x] T4.4 Responsif (tablet/landscape)
+- [x] T4.5 Tema terang/gelap, ikon & warna kategori
+- [x] T4.6 Uji alur navigasi, tombol back
 
 ## Fase 5 – Pengujian
 - [ ] T5.1 Uji semua CRUD manual (`docs/07-TESTING-CHECKLIST.md`)
@@ -70,3 +70,4 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - 2026-12-06 – Repo GitHub dihubungkan dan di-push ke `origin/main`. Tahap 3 Fase 1 (Fondasi Kode) selesai: `flutter analyze` 0 masalah, `flutter test` 3/3 lulus.
 - 2026-12-06 – Tahap 3 Fase 2 (Fitur CRUD & Layar UI) selesai: seluruh layar & widget utama diimplementasikan; `flutter analyze` 0 masalah, `flutter test` 4/4 lulus.
 - 2026-12-06 – Tahap 3 Fase 3 (Penyimpanan Lokal & Offline Fallback) selesai: banner offline di Kategori, unit test Provider & SettingsService ditambahkan; `flutter analyze` 0 masalah, `flutter test` 9/9 lulus.
+- 2026-12-06 – Tahap 3 Fase 4 (UI/UX, Responsivitas, Tema Gelap, Uji Navigasi) selesai: `flutter analyze` 0 masalah, `flutter test` 10/10 lulus.
