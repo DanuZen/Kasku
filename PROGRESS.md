@@ -16,20 +16,20 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 
 ## Fase 0 – Persiapan
 - [x] T0.1 Install Flutter SDK, Android Studio, emulator (Flutter 3.41.9, AVD `KasKu_API36` API 36)
-- [~] T0.2 Buat repo GitHub (public / undang dosen) – menunggu URL dari pemilik; branch tunggal `main` (individu)
-- [~] T0.3 Buat project Supabase, jalankan `supabase/schema.sql` – menunggu pemilik
+- [x] T0.2 Buat repo GitHub (public / undang dosen) – terhubung ke `origin/main`
+- [x] T0.3 Buat project Supabase, jalankan `supabase/schema.sql`
 - [x] T0.4 `flutter create` di root, `docs/` dan `supabase/` utuh
 - [x] T0.5 Tambah dependensi di `pubspec.yaml`
-- [~] T0.6 `.env.example` ada, `.env` di `.gitignore`; isi `.env` menunggu pemilik
+- [x] T0.6 `.env.example` ada, `.env` terisi dan di-ignore oleh `.gitignore`
 
 ## Fase 1 – Fondasi Kode
-- [x] T1.1 Susun struktur folder (lihat `docs/06-ARCHITECTURE.md`) – kerangka kosong
-- [ ] T1.2 Model `Transaction` & `Category` (`fromJson`, `toJson`, `copyWith`)
-- [ ] T1.3 `SupabaseService` (init + CRUD mentah)
-- [ ] T1.4 `LocalDbService` (sqflite) + `SettingsService` (shared_preferences)
-- [ ] T1.5 `TransactionRepository` (gabung API + cache)
-- [ ] T1.6 `TransactionProvider` & `CategoryProvider` & `ThemeProvider`
-- [ ] T1.7 Setup `MultiProvider`, routes, tema di `main.dart`
+- [x] T1.1 Susun struktur folder (lihat `docs/06-ARCHITECTURE.md`)
+- [x] T1.2 Model `Transaction` & `Category` (`fromJson`, `toJson`, `copyWith`)
+- [x] T1.3 `SupabaseService` (init + CRUD mentah)
+- [x] T1.4 `LocalDbService` (sqflite) + `SettingsService` (shared_preferences)
+- [x] T1.5 `TransactionRepository` (gabung API + cache)
+- [x] T1.6 `TransactionProvider` & `CategoryProvider` & `ThemeProvider`
+- [x] T1.7 Setup `MultiProvider`, routes, tema di `main.dart` & `app.dart`
 
 ## Fase 2 – Fitur CRUD
 - [ ] T2.1 Read: layar beranda (daftar + ringkasan saldo)
@@ -67,3 +67,4 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 
 ## Log
 - 2026-12-06 – Tahap 0–2 selesai. `flutter analyze`: No issues found. `flutter test`: 1/1 lulus (smoke test kerangka).
+- 2026-12-06 – Repo GitHub dihubungkan dan di-push ke `origin/main`. Tahap 3 Fase 1 (Fondasi Kode) selesai: `flutter analyze` 0 masalah, `flutter test` 3/3 lulus.

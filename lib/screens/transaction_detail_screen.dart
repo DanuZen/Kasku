@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
-/// Layar Detail Transaksi. Diimplementasikan pada Fase 2.
+/// Layar Detail Transaksi. Diimplementasikan lengkap pada Fase 2.
 class TransactionDetailScreen extends StatelessWidget {
-  const TransactionDetailScreen({super.key});
+  const TransactionDetailScreen({super.key, required this.transactionId});
+
+  final String transactionId;
 
   @override
   Widget build(BuildContext context) {

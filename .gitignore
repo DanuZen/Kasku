@@ -1,4 +1,4 @@
-﻿# Arsip lokal (zip asli & cadangan)
+# Arsip lokal (zip asli & cadangan)
 _arsip/
 
 # Kredensial Supabase (JANGAN di-commit; gunakan .env.example)
