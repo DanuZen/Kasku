@@ -32,12 +32,12 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - [x] T1.7 Setup `MultiProvider`, routes, tema di `main.dart` & `app.dart`
 
 ## Fase 2 – Fitur CRUD
-- [ ] T2.1 Read: layar beranda (daftar + ringkasan saldo)
-- [ ] T2.2 Create: form tambah (validasi: judul wajib, nominal > 0)
-- [ ] T2.3 Update: form ubah (isi awal dari data)
-- [ ] T2.4 Delete: dialog konfirmasi + hapus
-- [ ] T2.5 Filter kategori & bulan
-- [ ] T2.6 Layar kategori (lihat + tambah)
+- [x] T2.1 Read: layar beranda (daftar + ringkasan saldo)
+- [x] T2.2 Create: form tambah (validasi: judul wajib, nominal > 0)
+- [x] T2.3 Update: form ubah (isi awal dari data)
+- [x] T2.4 Delete: dialog konfirmasi + hapus
+- [x] T2.5 Filter kategori & bulan
+- [x] T2.6 Layar kategori (lihat + tambah)
 
 ## Fase 3 – Penyimpanan Lokal
 - [ ] T3.1 Cache hasil GET ke sqflite
@@ -68,3 +68,4 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 ## Log
 - 2026-12-06 – Tahap 0–2 selesai. `flutter analyze`: No issues found. `flutter test`: 1/1 lulus (smoke test kerangka).
 - 2026-12-06 – Repo GitHub dihubungkan dan di-push ke `origin/main`. Tahap 3 Fase 1 (Fondasi Kode) selesai: `flutter analyze` 0 masalah, `flutter test` 3/3 lulus.
+- 2026-12-06 – Tahap 3 Fase 2 (Fitur CRUD & Layar UI) selesai: seluruh layar & widget utama diimplementasikan; `flutter analyze` 0 masalah, `flutter test` 4/4 lulus.

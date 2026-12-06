@@ -1,3 +1,5 @@
+import 'package:flutter/material.dart';
+
 /// Model data kategori yang merepresentasikan tabel `categories` di Supabase.
 class CategoryModel {
   const CategoryModel({
@@ -61,5 +63,47 @@ class CategoryModel {
       color: color ?? this.color,
       createdAt: createdAt ?? this.createdAt,
     );
+  }
+
+  /// Daftar ikon yang tersedia untuk kategori.
+  static const Map<String, IconData> availableIcons = {
+    'restaurant': Icons.restaurant,
+    'directions_bus': Icons.directions_bus,
+    'shopping_bag': Icons.shopping_bag,
+    'school': Icons.school,
+    'movie': Icons.movie,
+    'payments': Icons.payments,
+    'home': Icons.home,
+    'local_hospital': Icons.local_hospital,
+    'sports_esports': Icons.sports_esports,
+    'savings': Icons.savings,
+    'category': Icons.category,
+  };
+
+  /// Daftar warna hex standar untuk pilihan kategori baru.
+  static const List<String> availableColors = [
+    '#FF7043',
+    '#42A5F5',
+    '#AB47BC',
+    '#26A69A',
+    '#FFCA28',
+    '#66BB6A',
+    '#EC407A',
+    '#5C6BC0',
+    '#9E9E9E',
+  ];
+
+  static IconData iconFor(String? iconName) {
+    return availableIcons[iconName] ?? Icons.category;
+  }
+
+  static Color colorFor(String? hex) {
+    if (hex == null || hex.trim().isEmpty) return const Color(0xFF6C63FF);
+    final clean = hex.replaceAll('#', '').trim();
+    if (clean.length == 6) {
+      final parsed = int.tryParse('FF$clean', radix: 16);
+      if (parsed != null) return Color(parsed);
+    }
+    return const Color(0xFF6C63FF);
   }
 }

@@ -1,4 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
 import 'package:provider/provider.dart';
 
 import 'package:kasku/app.dart';
@@ -12,7 +13,11 @@ import 'package:kasku/services/supabase_service.dart';
 import 'package:kasku/utils/validators.dart';
 
 void main() {
-  testWidgets('KasKuApp menampilkan layar Beranda', (tester) async {
+  setUpAll(() async {
+    await initializeDateFormatting('id_ID');
+  });
+
+  testWidgets('KasKuApp menampilkan layar Beranda KasKu', (tester) async {
     final repository = TransactionRepository(
       supabaseService: SupabaseService(),
       localDbService: LocalDbService(),
@@ -39,7 +44,7 @@ void main() {
       ),
     );
 
-    expect(find.text('Beranda'), findsOneWidget);
+    expect(find.text('KasKu'), findsOneWidget);
   });
 
   group('Validators', () {
@@ -55,6 +60,11 @@ void main() {
       expect(Validators.amount('-5000'), isNotNull);
       expect(Validators.amount('abc'), isNotNull);
       expect(Validators.amount('15000'), isNull);
+    });
+
+    test('menolak nama kategori kosong', () {
+      expect(Validators.categoryName(''), isNotNull);
+      expect(Validators.categoryName('Kesehatan'), isNull);
     });
   });
 }
