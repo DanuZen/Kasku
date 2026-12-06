@@ -12,7 +12,7 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 | 1 | Cek lingkungan (Flutter, Android SDK, emulator, Git) | [x] |
 | 2 | Inisiasi proyek Flutter, dependensi, kerangka `lib/` | [x] |
 | 3 | Implementasi Fase 1–5 | [x] |
-| 4 | Dokumentasi & penutup | [ ] |
+| 4 | Dokumentasi & penutup | [x] |
 
 ## Fase 0 – Persiapan
 - [x] T0.1 Install Flutter SDK, Android Studio, emulator (Flutter 3.41.9, AVD `KasKu_API36` API 36)
@@ -58,11 +58,11 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - [x] T5.3 `flutter analyze` tanpa error, rapikan kode & hapus kode mati
 
 ## Fase 6 – Dokumentasi
-- [ ] T6.1 README.md (deskripsi, target pengguna, anggota & peran, setup)
+- [x] T6.1 README.md (deskripsi, target pengguna, anggota & peran, setup)
 - [ ] T6.2 Ambil screenshot tiap layar utama – **manual (pemilik)**
 - [ ] T6.3 Laporan PDF ≤ 5 hlm – **manual (pemilik)**
 - [ ] T6.4 Rekam video demo 3–5 menit + upload – **manual (pemilik)**
-- [ ] T6.5 Cek akhir seluruh poin di `docs/02-REQUIREMENTS-TRACEABILITY.md`
+- [x] T6.5 Cek akhir seluruh poin di `docs/02-REQUIREMENTS-TRACEABILITY.md`
 - [ ] T6.6 Submit: link repo, PDF, link video – **manual (pemilik)**
 
 ## Log
@@ -72,3 +72,4 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - 2026-12-06 – Tahap 3 Fase 3 (Penyimpanan Lokal & Offline Fallback) selesai: banner offline di Kategori, unit test Provider & SettingsService ditambahkan; `flutter analyze` 0 masalah, `flutter test` 9/9 lulus.
 - 2026-12-06 – Tahap 3 Fase 4 (UI/UX, Responsivitas, Tema Gelap, Uji Navigasi) selesai: `flutter analyze` 0 masalah, `flutter test` 10/10 lulus.
 - 2026-12-06 – Tahap 3 Fase 5 (Pengujian End-to-End di Emulator `KasKu_API36`) selesai: TC-01 s/d TC-14 lulus seluruhnya.
+- 2026-12-07 – Tahap 4 (Dokumentasi & Penutup) selesai: `README.md`, `docs/02-REQUIREMENTS-TRACEABILITY.md`, dan `report/BAHAN_LAPORAN.md` diperbarui. Tinggal tugas manual pemilik (screenshot, laporan PDF, video demo, set repo Public/collaborator, submit).
