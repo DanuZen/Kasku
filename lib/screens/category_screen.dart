@@ -222,29 +222,47 @@ class _CategoryScreenState extends State<CategoryScreen> {
 
     return RefreshIndicator(
       onRefresh: provider.fetchCategories,
-      child: ListView.builder(
-        physics: const AlwaysScrollableScrollPhysics(),
-        padding: const EdgeInsets.fromLTRB(16, 12, 16, 88),
-        itemCount: provider.items.length,
-        itemBuilder: (context, index) {
-          final cat = provider.items[index];
-          final color = CategoryModel.colorFor(cat.color);
-          final icon = CategoryModel.iconFor(cat.icon);
-          return Card(
-            margin: const EdgeInsets.only(bottom: 8),
-            child: ListTile(
-              leading: CircleAvatar(
-                backgroundColor: color.withValues(alpha: 0.16),
-                foregroundColor: color,
-                child: Icon(icon),
-              ),
-              title: Text(
-                cat.name,
-                style: const TextStyle(fontWeight: FontWeight.w600),
+      child: Column(
+        children: [
+          if (provider.isOffline)
+            Container(
+              width: double.infinity,
+              padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+              color: Theme.of(context).colorScheme.tertiaryContainer,
+              child: Text(
+                'Mode offline — menampilkan kategori dari cache lokal',
+                style: Theme.of(context).textTheme.bodySmall?.copyWith(
+                      color: Theme.of(context).colorScheme.onTertiaryContainer,
+                    ),
               ),
             ),
-          );
-        },
+          Expanded(
+            child: ListView.builder(
+              physics: const AlwaysScrollableScrollPhysics(),
+              padding: const EdgeInsets.fromLTRB(16, 12, 16, 88),
+              itemCount: provider.items.length,
+              itemBuilder: (context, index) {
+                final cat = provider.items[index];
+                final color = CategoryModel.colorFor(cat.color);
+                final icon = CategoryModel.iconFor(cat.icon);
+                return Card(
+                  margin: const EdgeInsets.only(bottom: 8),
+                  child: ListTile(
+                    leading: CircleAvatar(
+                      backgroundColor: color.withValues(alpha: 0.16),
+                      foregroundColor: color,
+                      child: Icon(icon),
+                    ),
+                    title: Text(
+                      cat.name,
+                      style: const TextStyle(fontWeight: FontWeight.w600),
+                    ),
+                  ),
+                );
+              },
+            ),
+          ),
+        ],
       ),
     );
   }

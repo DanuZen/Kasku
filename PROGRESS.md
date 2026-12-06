@@ -40,9 +40,9 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - [x] T2.6 Layar kategori (lihat + tambah)
 
 ## Fase 3 – Penyimpanan Lokal
-- [ ] T3.1 Cache hasil GET ke sqflite
-- [ ] T3.2 Fallback ke cache saat gagal/offline + banner "Mode offline"
-- [ ] T3.3 Simpan tema & filter terakhir (shared_preferences)
+- [x] T3.1 Cache hasil GET ke sqflite
+- [x] T3.2 Fallback ke cache saat gagal/offline + banner "Mode offline"
+- [x] T3.3 Simpan tema & filter terakhir (shared_preferences)
 
 ## Fase 4 – UI/UX
 - [ ] T4.1 Loading state di semua layar
@@ -69,3 +69,4 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - 2026-12-06 – Tahap 0–2 selesai. `flutter analyze`: No issues found. `flutter test`: 1/1 lulus (smoke test kerangka).
 - 2026-12-06 – Repo GitHub dihubungkan dan di-push ke `origin/main`. Tahap 3 Fase 1 (Fondasi Kode) selesai: `flutter analyze` 0 masalah, `flutter test` 3/3 lulus.
 - 2026-12-06 – Tahap 3 Fase 2 (Fitur CRUD & Layar UI) selesai: seluruh layar & widget utama diimplementasikan; `flutter analyze` 0 masalah, `flutter test` 4/4 lulus.
+- 2026-12-06 – Tahap 3 Fase 3 (Penyimpanan Lokal & Offline Fallback) selesai: banner offline di Kategori, unit test Provider & SettingsService ditambahkan; `flutter analyze` 0 masalah, `flutter test` 9/9 lulus.
