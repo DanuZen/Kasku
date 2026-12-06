@@ -59,8 +59,8 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 
 ## Fase 6 – Dokumentasi
 - [x] T6.1 README.md (deskripsi, target pengguna, anggota & peran, setup)
-- [ ] T6.2 Ambil screenshot tiap layar utama – **manual (pemilik)**
-- [ ] T6.3 Laporan PDF ≤ 5 hlm – **manual (pemilik)**
+- [x] T6.2 Ambil screenshot tiap layar utama (`report/assets/screenshots/01-home.png` s/d `06-offline-error.png`)
+- [~] T6.3 Laporan PDF ≤ 5 hlm – 6 screenshot sudah dimasukkan ke `report/Laporan_KasKu_Template_UNP.docx`; ekspor ke PDF dilakukan manual di Word setelah mengosongkan drive C
 - [ ] T6.4 Rekam video demo 3–5 menit + upload – **manual (pemilik)**
 - [x] T6.5 Cek akhir seluruh poin di `docs/02-REQUIREMENTS-TRACEABILITY.md`
 - [ ] T6.6 Submit: link repo, PDF, link video – **manual (pemilik)**
@@ -73,3 +73,4 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - 2026-12-06 – Tahap 3 Fase 4 (UI/UX, Responsivitas, Tema Gelap, Uji Navigasi) selesai: `flutter analyze` 0 masalah, `flutter test` 10/10 lulus.
 - 2026-12-06 – Tahap 3 Fase 5 (Pengujian End-to-End di Emulator `KasKu_API36`) selesai: TC-01 s/d TC-14 lulus seluruhnya.
 - 2026-12-07 – Tahap 4 (Dokumentasi & Penutup) selesai: `README.md`, `docs/02-REQUIREMENTS-TRACEABILITY.md`, dan `report/BAHAN_LAPORAN.md` diperbarui. Tinggal tugas manual pemilik (screenshot, laporan PDF, video demo, set repo Public/collaborator, submit).
+- 2026-12-07 – 6 screenshot diambil dari emulator dan dimasukkan ke `report/Laporan_KasKu_Template_UNP.docx`; repo GitHub terverifikasi `public`.
