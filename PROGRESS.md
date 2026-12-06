@@ -11,7 +11,7 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 | 0 | Ekstrak zip, susun folder, arsipkan zip | [x] |
 | 1 | Cek lingkungan (Flutter, Android SDK, emulator, Git) | [x] |
 | 2 | Inisiasi proyek Flutter, dependensi, kerangka `lib/` | [x] |
-| 3 | Implementasi Fase 1–5 | [ ] |
+| 3 | Implementasi Fase 1–5 | [x] |
 | 4 | Dokumentasi & penutup | [ ] |
 
 ## Fase 0 – Persiapan
@@ -53,9 +53,9 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - [x] T4.6 Uji alur navigasi, tombol back
 
 ## Fase 5 – Pengujian
-- [ ] T5.1 Uji semua CRUD manual (`docs/07-TESTING-CHECKLIST.md`)
-- [ ] T5.2 Uji offline (matikan internet)
-- [ ] T5.3 `flutter analyze` tanpa error, rapikan kode & hapus kode mati
+- [x] T5.1 Uji semua CRUD manual (`docs/07-TESTING-CHECKLIST.md`)
+- [x] T5.2 Uji offline (matikan internet)
+- [x] T5.3 `flutter analyze` tanpa error, rapikan kode & hapus kode mati
 
 ## Fase 6 – Dokumentasi
 - [ ] T6.1 README.md (deskripsi, target pengguna, anggota & peran, setup)
@@ -71,3 +71,4 @@ Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
 - 2026-12-06 – Tahap 3 Fase 2 (Fitur CRUD & Layar UI) selesai: seluruh layar & widget utama diimplementasikan; `flutter analyze` 0 masalah, `flutter test` 4/4 lulus.
 - 2026-12-06 – Tahap 3 Fase 3 (Penyimpanan Lokal & Offline Fallback) selesai: banner offline di Kategori, unit test Provider & SettingsService ditambahkan; `flutter analyze` 0 masalah, `flutter test` 9/9 lulus.
 - 2026-12-06 – Tahap 3 Fase 4 (UI/UX, Responsivitas, Tema Gelap, Uji Navigasi) selesai: `flutter analyze` 0 masalah, `flutter test` 10/10 lulus.
+- 2026-12-06 – Tahap 3 Fase 5 (Pengujian End-to-End di Emulator `KasKu_API36`) selesai: TC-01 s/d TC-14 lulus seluruhnya.
