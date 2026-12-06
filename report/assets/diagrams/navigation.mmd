@@ -1,0 +1,12 @@
+flowchart TD
+    S[Splash / Init] --> H[Beranda]
+    H -->|FAB +| F[Form Tambah]
+    H -->|Tap item| D[Detail]
+    D -->|Edit| E[Form Ubah]
+    D -->|Hapus| C{Konfirmasi}
+    C -->|Ya| H
+    C -->|Batal| D
+    F -->|Simpan| H
+    E -->|Simpan| H
+    H --> K[Kategori]
+    H --> P[Pengaturan]

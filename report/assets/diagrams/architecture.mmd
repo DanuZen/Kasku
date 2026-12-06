@@ -1,0 +1,6 @@
+flowchart TD
+    UI[UI: Screens & Widgets] -->|watch / read| PR[Provider: state & logika bisnis]
+    PR --> RP[Repository]
+    RP --> API[SupabaseService - REST API]
+    RP --> LDB[LocalDbService - sqflite]
+    PR --> SET[SettingsService - shared_preferences]

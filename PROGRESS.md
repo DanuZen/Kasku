@@ -1,0 +1,69 @@
+# PROGRESS – KasKu
+
+Pelacak kemajuan proyek. Disalin dari `docs/05-TASKS.md` dan diperbarui setiap tahap.
+Pengerja tunggal: **Wira Fikri Ramadanu (23343023)**.
+
+Legenda: `[x]` selesai, `[ ]` belum, `[~]` sebagian / menunggu tindakan manual.
+
+## Status Tahap Kerja
+| Tahap | Isi | Status |
+|---|---|---|
+| 0 | Ekstrak zip, susun folder, arsipkan zip | [x] |
+| 1 | Cek lingkungan (Flutter, Android SDK, emulator, Git) | [x] |
+| 2 | Inisiasi proyek Flutter, dependensi, kerangka `lib/` | [x] |
+| 3 | Implementasi Fase 1–5 | [ ] |
+| 4 | Dokumentasi & penutup | [ ] |
+
+## Fase 0 – Persiapan
+- [x] T0.1 Install Flutter SDK, Android Studio, emulator (Flutter 3.41.9, AVD `KasKu_API36` API 36)
+- [~] T0.2 Buat repo GitHub (public / undang dosen) – menunggu URL dari pemilik; branch tunggal `main` (individu)
+- [~] T0.3 Buat project Supabase, jalankan `supabase/schema.sql` – menunggu pemilik
+- [x] T0.4 `flutter create` di root, `docs/` dan `supabase/` utuh
+- [x] T0.5 Tambah dependensi di `pubspec.yaml`
+- [~] T0.6 `.env.example` ada, `.env` di `.gitignore`; isi `.env` menunggu pemilik
+
+## Fase 1 – Fondasi Kode
+- [x] T1.1 Susun struktur folder (lihat `docs/06-ARCHITECTURE.md`) – kerangka kosong
+- [ ] T1.2 Model `Transaction` & `Category` (`fromJson`, `toJson`, `copyWith`)
+- [ ] T1.3 `SupabaseService` (init + CRUD mentah)
+- [ ] T1.4 `LocalDbService` (sqflite) + `SettingsService` (shared_preferences)
+- [ ] T1.5 `TransactionRepository` (gabung API + cache)
+- [ ] T1.6 `TransactionProvider` & `CategoryProvider` & `ThemeProvider`
+- [ ] T1.7 Setup `MultiProvider`, routes, tema di `main.dart`
+
+## Fase 2 – Fitur CRUD
+- [ ] T2.1 Read: layar beranda (daftar + ringkasan saldo)
+- [ ] T2.2 Create: form tambah (validasi: judul wajib, nominal > 0)
+- [ ] T2.3 Update: form ubah (isi awal dari data)
+- [ ] T2.4 Delete: dialog konfirmasi + hapus
+- [ ] T2.5 Filter kategori & bulan
+- [ ] T2.6 Layar kategori (lihat + tambah)
+
+## Fase 3 – Penyimpanan Lokal
+- [ ] T3.1 Cache hasil GET ke sqflite
+- [ ] T3.2 Fallback ke cache saat gagal/offline + banner "Mode offline"
+- [ ] T3.3 Simpan tema & filter terakhir (shared_preferences)
+
+## Fase 4 – UI/UX
+- [ ] T4.1 Loading state di semua layar
+- [ ] T4.2 Error state + tombol "Coba lagi" + SnackBar
+- [ ] T4.3 Empty state (ilustrasi/teks)
+- [ ] T4.4 Responsif (tablet/landscape)
+- [ ] T4.5 Tema terang/gelap, ikon & warna kategori
+- [ ] T4.6 Uji alur navigasi, tombol back
+
+## Fase 5 – Pengujian
+- [ ] T5.1 Uji semua CRUD manual (`docs/07-TESTING-CHECKLIST.md`)
+- [ ] T5.2 Uji offline (matikan internet)
+- [ ] T5.3 `flutter analyze` tanpa error, rapikan kode & hapus kode mati
+
+## Fase 6 – Dokumentasi
+- [ ] T6.1 README.md (deskripsi, target pengguna, anggota & peran, setup)
+- [ ] T6.2 Ambil screenshot tiap layar utama – **manual (pemilik)**
+- [ ] T6.3 Laporan PDF ≤ 5 hlm – **manual (pemilik)**
+- [ ] T6.4 Rekam video demo 3–5 menit + upload – **manual (pemilik)**
+- [ ] T6.5 Cek akhir seluruh poin di `docs/02-REQUIREMENTS-TRACEABILITY.md`
+- [ ] T6.6 Submit: link repo, PDF, link video – **manual (pemilik)**
+
+## Log
+- 2026-12-06 – Tahap 0–2 selesai. `flutter analyze`: No issues found. `flutter test`: 1/1 lulus (smoke test kerangka).

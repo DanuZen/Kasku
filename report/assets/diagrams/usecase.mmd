@@ -1,0 +1,13 @@
+flowchart LR
+    U([Pengguna])
+    subgraph KasKu
+        UC1(Lihat daftar transaksi)
+        UC2(Tambah transaksi)
+        UC3(Ubah transaksi)
+        UC4(Hapus transaksi)
+        UC5(Lihat ringkasan saldo)
+        UC6(Filter kategori / bulan)
+        UC7(Ganti tema)
+        UC8(Tambah kategori)
+    end
+    U --> UC1 & UC2 & UC3 & UC4 & UC5 & UC6 & UC7 & UC8
