@@ -90,5 +90,5 @@ Detail arsitektur: [`docs/06-ARCHITECTURE.md`](docs/06-ARCHITECTURE.md)
 
 ## Tautan Luaran
 - Repository: https://github.com/DanuZen/Kasku
-- Video demo: *(isi setelah upload)*
+- Video demo: https://youtu.be/7Kt2kUweBvU?si=Yl3BUjsPfYf8hJD6
 - Laporan PDF: *(isi setelah ekspor dari `report/Laporan_KasKu_Template_UNP.docx`)*
